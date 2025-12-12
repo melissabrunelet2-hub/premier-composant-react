@@ -1,0 +1,31 @@
+body {
+  font-family: "Nunito Sans", Arial, sans-serif;
+}
+
+/* Lien actif dans le menu */
+.navbar .nav-link.active {
+  text-decoration: underline;
+  font-weight: 700;
+}
+
+/* Liens du menu au survol */
+.navbar .nav-link:hover {
+  text-decoration: underline;
+}
+
+/* Cards : couleur + ombre au survol (on complétera sur les pages services/réalisations) */
+.card:hover {
+  background-color: #fefefe;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Boutons : assombrir au survol */
+.btn:hover {
+  filter: brightness(0.9);
+}
+
+/* Icônes / liens footer : éclaircir au survol */
+footer a:hover {
+  text-decoration: underline;
+  filter: brightness(1.2);
+}
